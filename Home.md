@@ -22,6 +22,7 @@
 ![사용자모드6](https://user-images.githubusercontent.com/33839093/77768160-70951080-7085-11ea-8cd0-c207c4d32bb7.jpg)
 광고 분석 의뢰 완료!
 
+
 ### 2. 실험자의 뇌파로 광고 분석
 
 ![실험자모드1jpg](https://user-images.githubusercontent.com/33839093/77768166-74289780-7085-11ea-9c4a-6b0a0057c464.jpg)
@@ -45,14 +46,16 @@
 ![실험자모드7](https://user-images.githubusercontent.com/33839093/77768515-ed27ef00-7085-11ea-9d6f-7bbc2bd1c976.jpg)
 실험자의 뇌파 측정 완료
 
+
 ### 3. 실험자 모드 결과 분석
 
 ![실험자모드_결과1](https://user-images.githubusercontent.com/33839093/77768519-eef1b280-7085-11ea-9ade-29a2e3f17249.jpg)
 광고를 시청한 실험자가 광고에 얼마나 끌렸는지 결과
 
 ![실험자모드_결과2](https://user-images.githubusercontent.com/33839093/77768520-ef8a4900-7085-11ea-9ec7-d8260e890c3e.jpg)
-시간별 실험자의 집중도와 긍정/부정도 그래프
+시간별 실험자의 집중도와 긍정/부정도 그래프, 
 집중도와 긍정/부정도에 따라 소비자의 구매 의사가 결정됨
+
 
 ### 4. 사용자 모드 결과 분석
 
@@ -60,7 +63,7 @@
 분석을 의뢰한 광고가 얼마나 소비자의 마음을 움직였는지 확인
 
 ![사용자모드_결과2](https://user-images.githubusercontent.com/33839093/77768526-f022df80-7085-11ea-8df2-75599a57ae0b.jpg)
-시간별 실험자의 집중도와 긍정/부정도 그래프
+시간별 실험자의 집중도와 긍정/부정도 그래프, 
 집중도와 긍정/부정도에 따라 소비자의 구매 의사가 결정됨
 
 
